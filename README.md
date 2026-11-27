@@ -162,6 +162,8 @@ Key findings:
 |---|---|
 | ![Repetition](docs/repetition.png) | ![Spectral & dynamics](docs/spectral_dynamics.png) |
 
+![Upsampling comb residual and bicoherence maps](docs/comb_bicoherence.png)
+
 ![Raw values per generator](docs/raw_values.png)
 
 ## Limitations

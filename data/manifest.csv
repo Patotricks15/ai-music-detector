@@ -1,0 +1,200 @@
+path,dataset,label,system,genre,vocals,license,source
+sonics/fake_09918_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_02.zip#fake_songs/fake_09918_suno_1.mp3
+sonics/fake_11454_suno_0.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_11454_suno_0.mp3
+sonics/fake_30600_suno_0.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_30600_suno_0.mp3
+sonics/fake_31891_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_31891_suno_1.mp3
+sonics/fake_48942_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_48942_suno_1.mp3
+sonics/fake_39746_suno_0.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_08.zip#fake_songs/fake_39746_suno_0.mp3
+sonics/fake_18686_suno_0.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_18686_suno_0.mp3
+sonics/fake_12921_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_12921_suno_1.mp3
+sonics/fake_49014_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_49014_suno_1.mp3
+sonics/fake_13417_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_13417_suno_1.mp3
+sonics/fake_19507_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_19507_suno_1.mp3
+sonics/fake_48221_suno_0.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_48221_suno_0.mp3
+sonics/fake_45910_suno_0.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_45910_suno_0.mp3
+sonics/fake_35175_suno_0.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_07.zip#fake_songs/fake_35175_suno_0.mp3
+sonics/fake_13485_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_13485_suno_1.mp3
+sonics/fake_14755_suno_0.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_14755_suno_0.mp3
+sonics/fake_49346_suno_0.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_49346_suno_0.mp3
+sonics/fake_31624_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_31624_suno_1.mp3
+sonics/fake_10259_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_02.zip#fake_songs/fake_10259_suno_1.mp3
+sonics/fake_25512_suno_1.mp3,sonics,ai,chirp-v2-xxl-alpha,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_05.zip#fake_songs/fake_25512_suno_1.mp3
+sonics/fake_09431_suno_1.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_02.zip#fake_songs/fake_09431_suno_1.mp3
+sonics/fake_16106_suno_1.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_16106_suno_1.mp3
+sonics/fake_20356_suno_1.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_20356_suno_1.mp3
+sonics/fake_09510_suno_0.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_02.zip#fake_songs/fake_09510_suno_0.mp3
+sonics/fake_37627_suno_1.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_07.zip#fake_songs/fake_37627_suno_1.mp3
+sonics/fake_53145_suno_0.mp3,sonics,ai,chirp-v3,reggae,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_10.zip#fake_songs/fake_53145_suno_0.mp3
+sonics/fake_17268_suno_0.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_17268_suno_0.mp3
+sonics/fake_25113_suno_0.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_05.zip#fake_songs/fake_25113_suno_0.mp3
+sonics/fake_41486_suno_0.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_08.zip#fake_songs/fake_41486_suno_0.mp3
+sonics/fake_38611_suno_1.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_07.zip#fake_songs/fake_38611_suno_1.mp3
+sonics/fake_15098_suno_0.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_15098_suno_0.mp3
+sonics/fake_43771_suno_0.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_08.zip#fake_songs/fake_43771_suno_0.mp3
+sonics/fake_18618_suno_0.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_18618_suno_0.mp3
+sonics/fake_28400_suno_1.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_28400_suno_1.mp3
+sonics/fake_43811_suno_0.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_08.zip#fake_songs/fake_43811_suno_0.mp3
+sonics/fake_51506_suno_0.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_10.zip#fake_songs/fake_51506_suno_0.mp3
+sonics/fake_31162_suno_1.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_31162_suno_1.mp3
+sonics/fake_35573_suno_1.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_07.zip#fake_songs/fake_35573_suno_1.mp3
+sonics/fake_26261_suno_0.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_05.zip#fake_songs/fake_26261_suno_0.mp3
+sonics/fake_26225_suno_1.mp3,sonics,ai,chirp-v3,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_05.zip#fake_songs/fake_26225_suno_1.mp3
+sonics/fake_11135_suno_1.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_11135_suno_1.mp3
+sonics/fake_27576_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_05.zip#fake_songs/fake_27576_suno_0.mp3
+sonics/fake_20099_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_20099_suno_0.mp3
+sonics/fake_53057_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_10.zip#fake_songs/fake_53057_suno_0.mp3
+sonics/fake_15540_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_15540_suno_0.mp3
+sonics/fake_01555_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_01.zip#fake_songs/fake_01555_suno_0.mp3
+sonics/fake_00837_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_01.zip#fake_songs/fake_00837_suno_0.mp3
+sonics/fake_32639_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_32639_suno_0.mp3
+sonics/fake_48356_suno_1.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_48356_suno_1.mp3
+sonics/fake_33897_suno_1.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_07.zip#fake_songs/fake_33897_suno_1.mp3
+sonics/fake_48654_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_48654_suno_0.mp3
+sonics/fake_46153_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_46153_suno_0.mp3
+sonics/fake_01959_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_01.zip#fake_songs/fake_01959_suno_0.mp3
+sonics/fake_11387_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_11387_suno_0.mp3
+sonics/fake_26375_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_05.zip#fake_songs/fake_26375_suno_0.mp3
+sonics/fake_31028_suno_1.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_31028_suno_1.mp3
+sonics/fake_34761_suno_1.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_07.zip#fake_songs/fake_34761_suno_1.mp3
+sonics/fake_44098_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_08.zip#fake_songs/fake_44098_suno_0.mp3
+sonics/fake_34260_suno_0.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_07.zip#fake_songs/fake_34260_suno_0.mp3
+sonics/fake_03449_suno_1.mp3,sonics,ai,chirp-v3.5,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_01.zip#fake_songs/fake_03449_suno_1.mp3
+sonics/fake_01463_udio_1.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_01.zip#fake_songs/fake_01463_udio_1.mp3
+sonics/fake_06681_udio_0.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_02.zip#fake_songs/fake_06681_udio_0.mp3
+sonics/fake_47325_udio_0.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_47325_udio_0.mp3
+sonics/fake_35833_udio_1.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_07.zip#fake_songs/fake_35833_udio_1.mp3
+sonics/fake_06560_udio_0.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_02.zip#fake_songs/fake_06560_udio_0.mp3
+sonics/fake_09103_udio_1.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_02.zip#fake_songs/fake_09103_udio_1.mp3
+sonics/fake_33148_udio_1.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_33148_udio_1.mp3
+sonics/fake_46018_udio_0.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_46018_udio_0.mp3
+sonics/fake_41772_udio_1.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_08.zip#fake_songs/fake_41772_udio_1.mp3
+sonics/fake_28545_udio_1.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_28545_udio_1.mp3
+sonics/fake_02503_udio_0.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_01.zip#fake_songs/fake_02503_udio_0.mp3
+sonics/fake_22199_udio_1.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_22199_udio_1.mp3
+sonics/fake_03101_udio_0.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_01.zip#fake_songs/fake_03101_udio_0.mp3
+sonics/fake_04722_udio_0.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_01.zip#fake_songs/fake_04722_udio_0.mp3
+sonics/fake_00510_udio_0.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_01.zip#fake_songs/fake_00510_udio_0.mp3
+sonics/fake_31804_udio_1.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_31804_udio_1.mp3
+sonics/fake_53554_udio_1.mp3,sonics,ai,udio-120s,orchestral,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_10.zip#fake_songs/fake_53554_udio_1.mp3
+sonics/fake_11972_udio_0.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_11972_udio_0.mp3
+sonics/fake_39656_udio_0.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_08.zip#fake_songs/fake_39656_udio_0.mp3
+sonics/fake_33466_udio_1.mp3,sonics,ai,udio-120s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_06.zip#fake_songs/fake_33466_udio_1.mp3
+sonics/fake_11501_udio_0.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_11501_udio_0.mp3
+sonics/fake_24277_udio_1.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_05.zip#fake_songs/fake_24277_udio_1.mp3
+sonics/fake_19337_udio_0.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_19337_udio_0.mp3
+sonics/fake_16206_udio_0.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_16206_udio_0.mp3
+sonics/fake_11575_udio_1.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_11575_udio_1.mp3
+sonics/fake_19614_udio_1.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_19614_udio_1.mp3
+sonics/fake_38580_udio_0.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_07.zip#fake_songs/fake_38580_udio_0.mp3
+sonics/fake_15767_udio_1.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_03.zip#fake_songs/fake_15767_udio_1.mp3
+sonics/fake_45142_udio_0.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_45142_udio_0.mp3
+sonics/fake_18793_udio_1.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_18793_udio_1.mp3
+sonics/fake_43813_udio_1.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_08.zip#fake_songs/fake_43813_udio_1.mp3
+sonics/fake_43252_udio_1.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_08.zip#fake_songs/fake_43252_udio_1.mp3
+sonics/fake_36254_udio_0.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_07.zip#fake_songs/fake_36254_udio_0.mp3
+sonics/fake_22185_udio_0.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_22185_udio_0.mp3
+sonics/fake_53481_udio_1.mp3,sonics,ai,udio-30s,world music,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_10.zip#fake_songs/fake_53481_udio_1.mp3
+sonics/fake_45563_udio_1.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_45563_udio_1.mp3
+sonics/fake_22261_udio_0.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_04.zip#fake_songs/fake_22261_udio_0.mp3
+sonics/fake_25389_udio_1.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_05.zip#fake_songs/fake_25389_udio_1.mp3
+sonics/fake_50331_udio_0.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_09.zip#fake_songs/fake_50331_udio_0.mp3
+sonics/fake_27660_udio_1.mp3,sonics,ai,udio-30s,nan,True,CC BY-NC 4.0,hf://awsaf49/sonics/fake_songs/part_05.zip#fake_songs/fake_27660_udio_1.mp3
+fma/078123.mp3,fma,real,human,Blues,,Attribution 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/078/078123.mp3
+fma/118725.mp3,fma,real,human,Blues,,Creative Commons Attribution-NonCommercial-NoDerivatives 4.0,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/118/118725.mp3
+fma/019125.mp3,fma,real,human,Blues,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/019/019125.mp3
+fma/118650.mp3,fma,real,human,Blues,,Attribution-ShareAlike,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/118/118650.mp3
+fma/001046.mp3,fma,real,human,Blues,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/001/001046.mp3
+fma/019128.mp3,fma,real,human,Blues,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/019/019128.mp3
+fma/019126.mp3,fma,real,human,Blues,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/019/019126.mp3
+fma/054348.mp3,fma,real,human,Blues,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/054/054348.mp3
+fma/003710.mp3,fma,real,human,Blues,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/003/003710.mp3
+fma/054350.mp3,fma,real,human,Blues,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/054/054350.mp3
+fma/012796.mp3,fma,real,human,Blues,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/012/012796.mp3
+fma/012567.mp3,fma,real,human,Country,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/012/012567.mp3
+fma/004744.mp3,fma,real,human,Country,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/004/004744.mp3
+fma/014942.mp3,fma,real,human,Country,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/014/014942.mp3
+fma/129483.mp3,fma,real,human,Country,,Creative Commons Attribution-NonCommercial-NoDerivatives 4.0,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/129/129483.mp3
+fma/014898.mp3,fma,real,human,Country,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/014/014898.mp3
+fma/014952.mp3,fma,real,human,Country,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/014/014952.mp3
+fma/004739.mp3,fma,real,human,Country,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/004/004739.mp3
+fma/129496.mp3,fma,real,human,Country,,Creative Commons Attribution-NonCommercial-NoDerivatives 4.0,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/129/129496.mp3
+fma/127051.mp3,fma,real,human,Country,,Attribution-NonCommercial-ShareAlike,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/127/127051.mp3
+fma/073505.mp3,fma,real,human,Country,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/073/073505.mp3
+fma/019222.mp3,fma,real,human,Country,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/019/019222.mp3
+fma/003386.mp3,fma,real,human,Electronic,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/003/003386.mp3
+fma/071814.mp3,fma,real,human,Electronic,,Creative Commons Attribution,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/071/071814.mp3
+fma/086155.mp3,fma,real,human,Electronic,,Creative Commons Attribution,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/086/086155.mp3
+fma/064540.mp3,fma,real,human,Electronic,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/064/064540.mp3
+fma/059277.mp3,fma,real,human,Electronic,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/059/059277.mp3
+fma/064454.mp3,fma,real,human,Electronic,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/064/064454.mp3
+fma/076029.mp3,fma,real,human,Electronic,,Creative Commons Attribution-NonCommercial-NoDerivatives 4.0,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/076/076029.mp3
+fma/117288.mp3,fma,real,human,Electronic,,Attribution-NoDerivatives 4.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/117/117288.mp3
+fma/111930.mp3,fma,real,human,Electronic,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/111/111930.mp3
+fma/126201.mp3,fma,real,human,Electronic,,Attribution-NonCommercial-ShareAlike,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/126/126201.mp3
+fma/003573.mp3,fma,real,human,Electronic,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/003/003573.mp3
+fma/091958.mp3,fma,real,human,Folk,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/091/091958.mp3
+fma/106450.mp3,fma,real,human,Folk,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/106/106450.mp3
+fma/039300.mp3,fma,real,human,Folk,,Attribution,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/039/039300.mp3
+fma/048811.mp3,fma,real,human,Folk,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/048/048811.mp3
+fma/063250.mp3,fma,real,human,Folk,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/063/063250.mp3
+fma/088872.mp3,fma,real,human,Folk,,Attribution 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/088/088872.mp3
+fma/005158.mp3,fma,real,human,Folk,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/005/005158.mp3
+fma/029461.mp3,fma,real,human,Folk,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/029/029461.mp3
+fma/000541.mp3,fma,real,human,Folk,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/000/000541.mp3
+fma/073798.mp3,fma,real,human,Folk,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/073/073798.mp3
+fma/073585.mp3,fma,real,human,Folk,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/073/073585.mp3
+fma/109686.mp3,fma,real,human,Hip-Hop,,Attribution-NonCommercial-ShareAlike,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/109/109686.mp3
+fma/094231.mp3,fma,real,human,Hip-Hop,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/094/094231.mp3
+fma/090111.mp3,fma,real,human,Hip-Hop,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/090/090111.mp3
+fma/114230.mp3,fma,real,human,Hip-Hop,,Attribution,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/114/114230.mp3
+fma/000005.mp3,fma,real,human,Hip-Hop,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/000/000005.mp3
+fma/060522.mp3,fma,real,human,Hip-Hop,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/060/060522.mp3
+fma/054716.mp3,fma,real,human,Hip-Hop,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/054/054716.mp3
+fma/118576.mp3,fma,real,human,Hip-Hop,,Creative Commons Attribution-NonCommercial-NoDerivatives 4.0,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/118/118576.mp3
+fma/103802.mp3,fma,real,human,Hip-Hop,,Creative Commons Attribution-NonCommercial-NoDerivatives 4.0,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/103/103802.mp3
+fma/013738.mp3,fma,real,human,Hip-Hop,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/013/013738.mp3
+fma/094454.mp3,fma,real,human,Hip-Hop,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/094/094454.mp3
+fma/035458.mp3,fma,real,human,Jazz,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/035/035458.mp3
+fma/072387.mp3,fma,real,human,Jazz,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/072/072387.mp3
+fma/027127.mp3,fma,real,human,Jazz,,Attribution,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/027/027127.mp3
+fma/062928.mp3,fma,real,human,Jazz,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/062/062928.mp3
+fma/000590.mp3,fma,real,human,Jazz,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/000/000590.mp3
+fma/027287.mp3,fma,real,human,Jazz,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/027/027287.mp3
+fma/064568.mp3,fma,real,human,Jazz,,Attribution-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/064/064568.mp3
+fma/004705.mp3,fma,real,human,Jazz,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/004/004705.mp3
+fma/030072.mp3,fma,real,human,Jazz,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/030/030072.mp3
+fma/071132.mp3,fma,real,human,Jazz,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/071/071132.mp3
+fma/036152.mp3,fma,real,human,Jazz,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/036/036152.mp3
+fma/085427.mp3,fma,real,human,Pop,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/085/085427.mp3
+fma/025808.mp3,fma,real,human,Pop,,Attribution-Noncommercial-Share Alike 2.0 UK: England ,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/025/025808.mp3
+fma/022476.mp3,fma,real,human,Pop,,Attribution 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/022/022476.mp3
+fma/041386.mp3,fma,real,human,Pop,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/041/041386.mp3
+fma/022072.mp3,fma,real,human,Pop,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/022/022072.mp3
+fma/120113.mp3,fma,real,human,Pop,,Attribution-NonCommercial,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/120/120113.mp3
+fma/052039.mp3,fma,real,human,Pop,,Attribution-NonCommercial,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/052/052039.mp3
+fma/093943.mp3,fma,real,human,Pop,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/093/093943.mp3
+fma/020706.mp3,fma,real,human,Pop,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/020/020706.mp3
+fma/131767.mp3,fma,real,human,Pop,,Creative Commons Attribution-NonCommercial-NoDerivatives 4.0,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/131/131767.mp3
+fma/001841.mp3,fma,real,human,Pop,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/001/001841.mp3
+fma/067595.mp3,fma,real,human,Rock,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/067/067595.mp3
+fma/101068.mp3,fma,real,human,Rock,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/101/101068.mp3
+fma/066202.mp3,fma,real,human,Rock,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/066/066202.mp3
+fma/000305.mp3,fma,real,human,Rock,,Attribution-Noncommercial-No Derivative Works 2.0 UK: England ,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/000/000305.mp3
+fma/123833.mp3,fma,real,human,Rock,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/123/123833.mp3
+fma/065301.mp3,fma,real,human,Rock,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/065/065301.mp3
+fma/015191.mp3,fma,real,human,Rock,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/015/015191.mp3
+fma/147771.mp3,fma,real,human,Rock,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/147/147771.mp3
+fma/060972.mp3,fma,real,human,Rock,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/060/060972.mp3
+fma/057964.mp3,fma,real,human,Rock,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/057/057964.mp3
+fma/065886.mp3,fma,real,human,Rock,,Attribution-NonCommercial-NoDerivatives (aka Music Sharing) 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/065/065886.mp3
+fma/077381.mp3,fma,real,human,Soul-RnB,,Attribution-NoDerivatives 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/077/077381.mp3
+fma/113811.mp3,fma,real,human,Soul-RnB,,Attribution-NonCommercial,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/113/113811.mp3
+fma/087593.mp3,fma,real,human,Soul-RnB,,Attribution-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/087/087593.mp3
+fma/000766.mp3,fma,real,human,Soul-RnB,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/000/000766.mp3
+fma/019682.mp3,fma,real,human,Soul-RnB,,Attribution-Noncommercial-Share Alike 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/019/019682.mp3
+fma/147700.mp3,fma,real,human,Soul-RnB,,Attribution-NoDerivatives 4.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/147/147700.mp3
+fma/028276.mp3,fma,real,human,Soul-RnB,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/028/028276.mp3
+fma/000755.mp3,fma,real,human,Soul-RnB,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/000/000755.mp3
+fma/028279.mp3,fma,real,human,Soul-RnB,,Attribution-Noncommercial-No Derivative Works 3.0 United States,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/028/028279.mp3
+fma/127020.mp3,fma,real,human,Soul-RnB,,Attribution-NonCommercial-ShareAlike,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/127/127020.mp3
+fma/000768.mp3,fma,real,human,Soul-RnB,,Attribution-NonCommercial-ShareAlike 3.0 International,https://os.unil.cloud.switch.ch/fma/fma_full.zip#fma_full/000/000768.mp3

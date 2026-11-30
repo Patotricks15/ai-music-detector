@@ -15,6 +15,8 @@ logistic calibrator learns each signal's weight and direction from labelled data
 Companion projects, same design:
 - [ai-image-detector](https://github.com/Patotricks15/ai-image-detector)
 - [ai-speech-detector](https://github.com/Patotricks15/ai-speech-detector)
+- [ai-text-detector](https://github.com/Patotricks15/ai-text-detector)
+- the cross-modal [report](https://github.com/Patotricks15/ai-detection-report)
 
 > **TL;DR of the experiment:**
 > - **As distributed, the benchmark is solved by the container.** Sample rate or bitrate alone gives AUC 1.00 (SONICS fakes are 16 kHz mono ~37 kbps; FMA songs 44.1 kHz stereo ~256 kbps).
